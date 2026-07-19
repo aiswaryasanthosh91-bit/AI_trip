@@ -1,0 +1,253 @@
+/* ===========================
+   BACKGROUND
+=========================== */
+
+.planner-container{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:70px 20px;
+
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600");
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+.planner-container h1{
+
+    color:white;
+    font-size:50px;
+    font-weight:800;
+    letter-spacing:1px;
+    margin-bottom:35px;
+
+    text-shadow:0 6px 15px rgba(0,0,0,.4);
+}
+
+/* ===========================
+   FORM
+=========================== */
+
+.planner-form{
+
+    width:700px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    border-radius:25px;
+
+    padding:40px;
+
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.35);
+
+    transition:.35s;
+}
+
+.planner-form:hover{
+
+    transform:translateY(-4px);
+}
+
+/* ===========================
+   INPUTS
+=========================== */
+
+.planner-form input,
+.planner-form select{
+
+    width:100%;
+
+    padding:16px 20px;
+
+    border-radius:15px;
+
+    border:2px solid rgba(255,255,255,.25);
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.35s;
+}
+
+.planner-form input::placeholder{
+
+    color:#e2e8f0;
+}
+
+.planner-form select{
+
+    cursor:pointer;
+}
+
+.planner-form option{
+
+    color:black;
+}
+
+/* ===========================
+   INPUT HOVER
+=========================== */
+
+.planner-form input:hover,
+.planner-form select:hover{
+
+    border-color:#38bdf8;
+}
+
+/* ===========================
+   INPUT FOCUS
+=========================== */
+
+.planner-form input:focus,
+.planner-form select:focus{
+
+    border-color:#38bdf8;
+
+    background:rgba(255,255,255,.18);
+
+    box-shadow:
+    0 0 18px rgba(56,189,248,.5);
+
+    transform:translateY(-3px);
+}
+
+/* ===========================
+   DATE
+=========================== */
+
+.date-group{
+
+    display:flex;
+    gap:20px;
+}
+
+.date-field{
+
+    flex:1;
+
+    display:flex;
+    flex-direction:column;
+}
+
+.date-field label{
+
+    color:white;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+    margin-bottom:10px;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.planner-form button{
+
+    margin-top:15px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(
+    135deg,
+    #06b6d4,
+    #2563eb,
+    #4f46e5
+    );
+
+    color:white;
+
+    font-size:19px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.35s;
+}
+
+.planner-form button:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 15px 30px rgba(37,99,235,.45);
+}
+
+.planner-form button:active{
+
+    transform:scale(.98);
+}
+
+/* ===========================
+   SCROLL BAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#38bdf8;
+
+    border-radius:20px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.planner-form{
+
+    width:100%;
+
+    padding:30px;
+}
+
+.date-group{
+
+    flex-direction:column;
+}
+
+.planner-container h1{
+
+    font-size:34px;
+
+    text-align:center;
+}
+
+}

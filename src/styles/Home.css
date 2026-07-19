@@ -1,0 +1,335 @@
+/*==============================
+SECTION
+==============================*/
+
+.destinations,
+.features{
+
+position:relative;
+
+overflow:hidden;
+
+padding:90px 7%;
+
+z-index:1;
+}
+
+/*==============================
+DESTINATION BG
+==============================*/
+
+.destinations{
+
+background:linear-gradient(
+-45deg,
+#020617,
+#0f172a,
+#1e3a8a,
+#0284c7,
+#06b6d4
+);
+
+background-size:400% 400%;
+
+animation:bgMove 15s ease infinite;
+}
+
+.destinations::before{
+
+content:"";
+
+position:absolute;
+
+inset:-20%;
+
+background:
+radial-gradient(circle at 20% 30%, rgba(56,189,248,.35), transparent 55%),
+radial-gradient(circle at 80% 70%, rgba(59,130,246,.30), transparent 55%);
+
+animation:drift 20s ease-in-out infinite alternate;
+
+z-index:0;
+
+pointer-events:none;
+}
+
+/*==============================
+FEATURE BG
+==============================*/
+
+.features{
+
+background:linear-gradient(
+-45deg,
+#ffffff,
+#dbeafe,
+#e0f2fe,
+#bae6fd
+);
+
+background-size:400% 400%;
+
+animation:bgMove 15s ease infinite;
+}
+
+.features::before{
+
+content:"";
+
+position:absolute;
+
+inset:-20%;
+
+background:
+radial-gradient(circle at 25% 25%, rgba(56,189,248,.25), transparent 55%),
+radial-gradient(circle at 75% 75%, rgba(147,197,253,.30), transparent 55%);
+
+animation:drift 20s ease-in-out infinite alternate;
+
+z-index:0;
+
+pointer-events:none;
+}
+
+/*==============================
+ANIMATED GRADIENT
+==============================*/
+
+@keyframes bgMove{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+@keyframes drift{
+
+0%{
+transform:translate(-3%,-2%) scale(1);
+}
+
+100%{
+transform:translate(3%,2%) scale(1.08);
+}
+
+}
+
+/*==============================
+HEADINGS
+==============================*/
+
+.destinations h2{
+
+position:relative;
+
+color:white;
+
+font-size:48px;
+
+text-align:center;
+
+margin-bottom:60px;
+
+z-index:2;
+}
+
+.features h2{
+
+position:relative;
+
+font-size:48px;
+
+text-align:center;
+
+margin-bottom:60px;
+
+color:#0f172a;
+
+z-index:2;
+}
+
+/*==============================
+CONTAINERS
+==============================*/
+
+.destination-container,
+.feature-container{
+
+display:flex;
+
+justify-content:center;
+
+gap:35px;
+
+flex-wrap:wrap;
+
+position:relative;
+
+z-index:2;
+}
+
+/*==============================
+FLOATING CIRCLES
+==============================*/
+
+.bg-circle{
+
+position:absolute;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(5px);
+
+box-shadow:0 0 30px rgba(255,255,255,.15);
+
+animation:float 8s infinite ease-in-out, pulse 5s infinite ease-in-out;
+}
+
+@keyframes pulse{
+
+0%,100%{
+box-shadow:0 0 30px rgba(255,255,255,.12);
+}
+
+50%{
+box-shadow:0 0 55px rgba(255,255,255,.28);
+}
+
+}
+
+/* Circle 1 */
+
+.circle1{
+
+width:250px;
+height:250px;
+
+top:-70px;
+left:-70px;
+}
+
+/* Circle2 */
+
+.circle2{
+
+width:180px;
+height:180px;
+
+bottom:30px;
+right:60px;
+
+animation-delay:2s;
+}
+
+/* Circle3 */
+
+.circle3{
+
+width:120px;
+height:120px;
+
+top:180px;
+right:25%;
+
+animation-delay:4s;
+}
+
+/* Circle4 */
+
+.circle4{
+
+width:220px;
+height:220px;
+
+top:-60px;
+right:-60px;
+}
+
+/* Circle5 */
+
+.circle5{
+
+width:150px;
+height:150px;
+
+bottom:50px;
+left:50px;
+
+animation-delay:3s;
+}
+
+/* Circle6 */
+
+.circle6{
+
+width:100px;
+height:100px;
+
+top:120px;
+left:40%;
+
+animation-delay:5s;
+}
+
+/*==============================
+FLOAT ANIMATION
+==============================*/
+
+@keyframes float{
+
+0%{
+
+transform:
+translateY(0px)
+translateX(0px);
+
+}
+
+50%{
+
+transform:
+translateY(-30px)
+translateX(15px);
+
+}
+
+100%{
+
+transform:
+translateY(0px)
+translateX(0px);
+
+}
+
+}
+
+/*==============================
+RESPONSIVE
+==============================*/
+
+@media(max-width:768px){
+
+.destinations,
+.features{
+
+padding:70px 20px;
+}
+
+.destinations h2,
+.features h2{
+
+font-size:34px;
+}
+
+}

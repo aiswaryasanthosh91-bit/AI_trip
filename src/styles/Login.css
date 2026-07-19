@@ -1,0 +1,150 @@
+.login-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1600");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+.login-card{
+
+    width:420px;
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+}
+
+.login-card h1{
+
+    color:white;
+
+    font-size:34px;
+
+    margin-bottom:10px;
+}
+
+.login-card p{
+
+    color:#e2e8f0;
+
+    margin-bottom:30px;
+
+    font-size:16px;
+}
+
+.login-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+.login-form input{
+
+    padding:15px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    font-size:16px;
+
+    background:rgba(255,255,255,.9);
+
+    transition:.3s;
+}
+
+.login-form input:focus{
+
+    transform:scale(1.02);
+
+    box-shadow:0 0 12px rgba(14,165,233,.7);
+}
+
+.login-form button{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(90deg,#0ea5e9,#2563eb);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.login-form button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(37,99,235,.5);
+}
+
+.register-text{
+
+    margin-top:25px;
+
+    color:white;
+
+    font-size:15px;
+}
+
+.register-text a{
+
+    color:#7dd3fc;
+
+    text-decoration:none;
+
+    font-weight:bold;
+}
+
+.register-text a:hover{
+
+    text-decoration:underline;
+}
+
+::placeholder{
+
+    color:#64748b;
+}
+
+@media(max-width:500px){
+
+.login-card{
+
+    width:100%;
+}
+}
